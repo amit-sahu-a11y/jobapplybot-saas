@@ -1,0 +1,4 @@
+# Create/edit .gitignore and add these lines
+echo "linkedin_profile/" >> .gitignore
+echo "applied_jobs.csv" >> .gitignore
+linkedin_profile/

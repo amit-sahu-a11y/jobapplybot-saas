@@ -1,0 +1,52 @@
+# ============================================================
+#  PROFILE.TXT  —  Your details for auto-filling job forms
+#  Edit the values on the RIGHT side of each = sign only.
+#  Do NOT change the key names on the left side.
+# ============================================================
+
+name           = Rohan Sharma
+phone          = 7067875206
+email          = rohanshrivastava50@gmail.com
+linkedin_password = #######
+city           = 
+state          = 
+country        = 
+
+# Experience & salary
+years_experience  = 2
+notice_period     = 0
+current_salary    = 360000
+expected_salary   = 600000
+
+# This is used for any open text / cover letter box
+summary = I am a skilled Python developer with 2 years of experience in building scalable applications. I have hands-on experience with Machine Learning, NLP, and REST APIs. I am a quick learner and a strong team player looking for growth opportunities.
+
+# LinkedIn / portfolio links
+linkedin       = https://linkedin.com/in/yourprofile
+github         = https://github.com/yourprofile
+portfolio      =
+
+# Visa / work authorization (yes / no)
+authorized     = yes
+
+# Willing to relocate (yes / no)
+relocate       = yes
+
+# Gender (Male / Female / Other / Prefer not to say)
+gender         = Male
+
+# Highest education degree
+degree         = Bachelor of Technology
+
+# College / university name
+college        = Delhi Technological University
+
+# Graduation year
+graduation_year = 2026
+
+# ============================================================
+#  JOB FILTER SETTINGS
+# ============================================================
+
+filter_enabled = yes
+job_keywords   = Machine Learning, Deep Learning, Data, ML, Software, Developer, Data Scientist, Data Engineer, AI Engineer, GenAI, LLM, NLP
